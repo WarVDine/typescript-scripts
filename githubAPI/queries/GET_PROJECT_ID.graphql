@@ -1,0 +1,14 @@
+query ($owner: String!, $number: Int!, $isOrg: Boolean!) {
+    org: organization(login: $owner) @include(if: $isOrg) {
+        projectV2(number: $number) {
+            id
+            title
+        }
+    }
+    user: user(login: $owner) @skip(if: $isOrg) {
+        projectV2(number: $number) {
+            id
+            title
+        }
+    }
+}

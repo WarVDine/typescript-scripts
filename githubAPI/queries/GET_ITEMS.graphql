@@ -1,0 +1,74 @@
+query ($id: ID!, $after: String) {
+    node(id: $id) {
+        ... on ProjectV2 {
+            items(first: 100, after: $after) {
+                nodes {
+                    id
+                    content {
+                        __typename
+                        ... on Issue {
+                            number
+                            title
+                            url
+                            closed
+                            assignees(first: 20) {
+                                nodes {
+                                    login
+                                }
+                            }
+                        }
+                        # ... on PullRequest {
+                        #     number
+                        #     title
+                        #     url
+                        #     merged
+                        #     assignees(first: 20) {
+                        #         nodes {
+                        #             login
+                        #         }
+                        #     }
+                        # }
+                    }
+                    fieldValues(first: 50) {
+                        nodes {
+                            __typename
+                            ... on ProjectV2ItemFieldNumberValue {
+                                field {
+                                    __typename
+                                    ... on ProjectV2Field {
+                                        id
+                                        name
+                                    }
+                                    ... on ProjectV2SingleSelectField {
+                                        id
+                                        name
+                                    }
+                                }
+                                number
+                            }
+                            ... on ProjectV2ItemFieldSingleSelectValue {
+                                field {
+                                    __typename
+                                    ... on ProjectV2Field {
+                                        id
+                                        name
+                                    }
+                                    ... on ProjectV2SingleSelectField {
+                                        id
+                                        name
+                                    }
+                                }
+                                name
+                                optionId
+                            }
+                        }
+                    }
+                }
+                pageInfo {
+                    hasNextPage
+                    endCursor
+                }
+            }
+        }
+    }
+}

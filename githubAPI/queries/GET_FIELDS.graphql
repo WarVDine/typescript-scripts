@@ -1,0 +1,24 @@
+query ($id: ID!) {
+    node(id: $id) {
+        ... on ProjectV2 {
+            fields(first: 100) {
+                nodes {
+                    __typename
+                    ... on ProjectV2Field {
+                        id
+                        name
+                        dataType
+                    }
+                    ... on ProjectV2SingleSelectField {
+                        id
+                        name
+                        options {
+                            id
+                            name
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

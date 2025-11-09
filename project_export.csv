@@ -1,0 +1,152 @@
+url,title,assignees,points,status,completed
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/218,"Program initial achievement framework into the game","",5,Backlog,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/198,"Connect UI pages together","",5,Backlog,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/197,"Update player select screen to allow adding AI players","",8,Backlog,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/217,"Upload assets to Steamworks page","",2,Backlog,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/90,"Create line to visually show track","",3,Won't Do,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/18,"Implement FMOD into the Unity project","",5,Won't Do,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/120,"Create sprites (bullet, missile, platform)","Darnaz",3,Won't Do,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/139,"Add headwear to stick figure characters","weiish|awang801",5,Won't Do,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/127,"Update bullet drone sprite","",2,Won't Do,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/177,"Game stops all movement after leaving the game","WarVDine",1,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/175,"Implement strong knockback with animation","lostourbox",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/206,"Create storyboard for trailer","Grimbiliah",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/185,"Create Achievements for game","DltRN",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/164,"Create rocket sprite","Grimbiliah",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/126,"Create sprites for rocket drone","paulwall28",3,In Progress,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/161,"Determine how shooting mechanic will work","WarVDine",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/135,"Implement Time and Score Win Conditions","Zzzzzzzzzzoe",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/160,"Update mechanic for players to shoot the basketball","lostourbox",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/60,"Create sprite for basket","taucetti",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/167,"Redesigning stick figure animations","Grimbiliah",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/146,"Create explosion particle system","weiish",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/184,"Implement bullet goes poof","furkandinc",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/166,"Create dash animations","Grimbiliah",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/174,"Spawn rocket and laser drones during \"Chaos\" gamemode","WarVDine",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/163,"Create new build of game","lostourbox",1,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/162,"Create beta game on steam","WarVDine",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/172,"Update arena sprites in game","WarVDine",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/173,"Update basket sprites in game","WarVDine",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/158,"Update music in game from google drive","WarVDine",1,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/88,"Integrate player indicators into main unity scene","",3,Won't Do,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/95,"Create animation for laser drone","graffixguy",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/153,"Create concept art for minimalist art direction","yjangdev",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/102,"Create Game Over Screen Layout for demo","Darnaz",0,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/81,"Create drone spawn system","lostourbox",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/24,"2nd variation of music track for main gameplay scene","Geartrude",8,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/171,"Create sprite for basket","Grimbiliah",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/133,"Create game options screen in UI","lb868",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/130,"Implement non-\"friendly fire\" game option","WarVDine",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/118,"Create system for bullet patterns to appear in the game","lostourbox",8,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/96,"Create animation for bullet to go \"poof\"","Grimbiliah",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/119,"Create platforms","rogerskev17",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/123,"Program a homing rocket","ahfawaz",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/92,"Create audio manager with music track","weiish",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/109,"When players are knocked back, the effect should be greater","Pepsui",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/98,"Player can jump on another player","Zzzzzzzzzzoe",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/121,"Update Rev Share agreement","lostourbox",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/137,"Create laser sprite and animation","Grimbiliah",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/142,"Create larger knockback animation","Grimbiliah",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/138,"Update stick figure sprites to use white+gray spritesheet","WarVDine",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/125,"Create confetti that will be fired on the basket where the goal was scored","weiish",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/91,"Integrate drone sprite into game","ahfawaz",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/80,"Implement a bullet pooling system","WarVDine",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/89,"Create player indicators","Darnaz",0,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/151,"Add bullet sprites into game","WarVDine",1,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/70,"Create pause menu","Darnaz",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/10,"Create sound effect for a player jumping","Darnaz",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/129,"Create head customizations for stick figure","Grimbiliah",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/11,"Create sound effect for player pushing","Darnaz",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/128,"Update stick figure sprites to add darker color on background limbs of stick figure","Grimbiliah",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/26,"Create music track for main gameplay scene","Geartrude",8,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/78,"Player can jump on a bullet","Zzzzzzzzzzoe",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/12,"Create sound effect for ball bouncing","Darnaz",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/59,"Update input to function with a controller","lostourbox",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/79,"Player can shove another player","Pepsui",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/122,"Create diagram of how all menus will flow between each other in-game","WarVDine",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/34,"Implement ability to move drone on track","ahfawaz",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/57,"Create game over screen for demo","Zzzzzzzzzzoe",0,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/148,"Create initial Steam Page","lostourbox",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/94,"Integrate arena sprite with arena prefab","Zzzzzzzzzzoe",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/64,"Integrate player animations into the game","lostourbox",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/63,"Create timer and end game for demo","WarVDine",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/35,"Create concept art for the game UI","Darnaz",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/9,"Create demo scene for player testing","Zzzzzzzzzzoe",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/15,"Create a Basket and Debug.Log when the basket ball goes inside","WarVDine",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/124,"Update in-game UI to show info in a more minimalist style","lb868",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/58,"Create Game UI during demo gameplay","lostourbox",0,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/4,"Create demo scene for ball interaction","Zzzzzzzzzzoe",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/37,"Add DOTween to the Unity project","Darnaz",1,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/5,"Create documentation for new contributors to follow","WarVDine",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/1,"Set up Unity project in Github","WarVDine",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/68,"Setup prototype scene","Darnaz",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/3,"Design initial programming architecture","WarVDine",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/23,"Variety of ball sprite designs","taucetti",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/62,"Create singular drone sprite","graffixguy",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/27,"Create concept art for the player characters","Darnaz",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/17,"Implement an input system that can move the player","Zzzzzzzzzzoe",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/6,"Create placeholder sprites for a player","graffixguy",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/30,"Integrate basketball sprites into the basketball prefab","Zzzzzzzzzzoe",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/39,"Implement ability for a player to push","Zzzzzzzzzzoe",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/25,"Create scoring system for game connected to scoring a basket","rogerskev17",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/31,"Drone can fire a bullet at target (with and without aiming)","WifeCuddler",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/61,"Create background for arena","taucetti",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/45,"19- Drones be able to shoot (aiming and not aiming)","WifeCuddler",0,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/49,"Use placeholder sprites for player character during movement","Zzzzzzzzzzoe",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/19,"Create demo scene to test enemy drones","ahfawaz",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/47,"Implement ability for a player to get knocked back","WarVDine",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/28,"Create concept art for mid-round gameplay","taucetti",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/33,"Create concept art for drones","graffixguy",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/43,"[graffixguy] Create sprites for a player based on initial designs","graffixguy",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/41,"[Mina] Create sprites for a player based on initial designs","taucetti",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/42,"[Darnaz] Create sprites for a player based on initial designs","Darnaz",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/16,"Implement the ability for the baskball to be thrown","Pepsui",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/54,"Bullets will knockback a player","Zzzzzzzzzzoe",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/55,"Create animations for player character running without a basketball animation","graffixguy",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/75,"Create animations for player character running with ball animation","graffixguy",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/83,"Create animations for player character shoving","graffixguy",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/77,"Create animations for player character shooting the ball animation","graffixguy",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/73,"Create animations for player character jumping without a ball animation","graffixguy",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/56,"Create start screen for Demo","lb868",0,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/104,"Create Build For Demo","lostourbox",0,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/53,"Player can pick up and throw the ball","lostourbox",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/67,"Create individual stick figure body segments that can be animated","taucetti",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/111,"Bullets should be destroyed when a goal is scored","Zzzzzzzzzzoe",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/108,"Players have a separate shove collider for shove+knockback collision","ahfawaz",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/114,"Player can aim to shoot","lostourbox",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/113,"Limit the amount of drones","lostourbox",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/76,"Create animations for player character jumping with a ball animation","graffixguy",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/74,"Create animations for player character getting knocked back animation","graffixguy",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/110,"When a player is invincible, the invincibility should last longer and visually show","WarVDine",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/165,"Create alternate spritesheets for the lazer drone","graffixguy",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/141,"Implement laser drone","WarVDine",5,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/147,"Create sprite for a bullet","Grimbiliah",2,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/155,"Create \"Player select\" screen prefab","lb868",8,In Progress,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/180,"When navigating menus, the controller loses focus of the game","lb868",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/183,"Update Unity version for game due to security vulnerability. **Critical**","ahfawaz",3,In Progress,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/199,"Create AI for players","lostourbox",8,In Progress,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/186,"Add support for D-Input Controllers","",2,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/188,"Make the basketball roll","",1,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/190,"Play findings","",0,Bugs,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/191,"Create prototype and game design for \"Patterns\" gamemode","WarVDine",8,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/194,"Update Start Screen to match planned game design","",3,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/195,"Update settings screen to match game design","",3,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/196,"Create credits screen","",3,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/200,"Create \"how to play\" art","",5,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/201,"Fix platform bugs","",3,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/203,"Add more fine-grained animation transitions for Jump, knockback, and aim+shoot; add new animation controller to test","WarVDine",8,In review,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/179,"Allow game options to change in practice mode","weiish",3,Done,true
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/159,"Upgrade shove into a dash","Zzzzzzzzzzoe",3,In review,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/205,"Create assets for steamworks","Grimbiliah",5,In review,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/134,"Create bullet pattern ideas","DltRN",3,In review,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/204,"Create achievement icons","taucetti",5,In Progress,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/157,"Make all projectiles explode when a basket is scored","ahfawaz",3,In Progress,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/210,"Create high quality animations for game","Grimbiliah",3,In Progress,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/215,"Update bullet pattern system to allow drones to enter and leave the arena","weiish",8,In Progress,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/214,"Create platform layouts for the game","DltRN",3,In Progress,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/213,"Create art for platforms to match each arena","Grimbiliah",3,In Progress,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/211,"Create controller graphic during player select","",3,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/212,"Update the baskets so the player cannot fall inside","Zzzzzzzzzzoe",2,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/216,"Update baskets to extend the pole all the way to the ground","",3,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/219,"Create tutorial for players","lostourbox",8,READY!,false
+https://github.com/Lost-Our-Box/Bullet-Hell-Basketball/issues/220,"Create new in-game logo for \"Bullet Barrage Basketball\"","",5,READY!,false
