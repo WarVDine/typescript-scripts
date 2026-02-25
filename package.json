@@ -5,7 +5,9 @@
     "main": "index.ts",
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1",
-        "fetchGithubData": "ts-node ./githubAPI/exportProjectPoints.ts"
+        "fetchGithubData": "ts-node ./githubAPI/exportProjectPoints.ts",
+        "testTerminalSpinner": "ts-node ./coinToss/terminalSpinner.ts",
+        "coinToss": "ts-node ./coinToss/coinToss.ts"
     },
     "keywords": [],
     "author": "",
