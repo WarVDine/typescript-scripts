@@ -116,5 +116,6 @@ const coinTossCharacters = [
     }
 
     readline.write("Thanks for playing! Goodbye!\n");
+    readline.write("\x1b[?25h"); // Show the cursor before exiting
     readline.close();
 })();
